@@ -15,3 +15,8 @@
 * Create and attach a menubar to main Window
 ![gtnap_windows_menu](https://user-images.githubusercontent.com/42999199/183255278-ccca480e-a8b0-490e-b315-5a0918f68bfc.png)
 
+## Questions
+
+* What tools/procedures do you use to debug Harbor programs? Breakpoints, inspect variables, etc.
+
+
