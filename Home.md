@@ -33,3 +33,7 @@
 
 * Implement a full nappgui-wrapper into harbour. In this way, the application will be able to create any interface configuration with the required widgets and drawing areas.
 
+* Terminal text commands (like `@ 0, 0 SAY "This is line 0"`) cannot be mixed into GUI layouts. They can be redirected to "terminal widget" (see images). This terminal can be integrated into GUI, show in other window, hide it, show it again, etc.
+
+ 
+
